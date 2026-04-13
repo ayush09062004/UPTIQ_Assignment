@@ -1,0 +1,35 @@
+# ============================================================
+# Agent Evaluation Framework — Python Dependencies
+# ============================================================
+# Core (always required — standard library supplements)
+# ============================================================
+
+# No external dependencies are required for the minimal heuristic-judge mode.
+# All packages below are OPTIONAL and enable enhanced functionality.
+
+# ============================================================
+# OPTIONAL: LLM judge + HuggingFace agent
+# ============================================================
+# Uncomment to enable the FLAN-T5 LLM-as-a-judge and HuggingFace chatbot.
+# transformers>=4.35.0
+# torch>=2.0.0           # CPU-only build: pip install torch --index-url https://download.pytorch.org/whl/cpu
+# sentencepiece>=0.1.99  # Required by some tokenizers (e.g., FLAN-T5 large)
+# accelerate>=0.24.0     # Optional: speeds up model loading
+
+# ============================================================
+# OPTIONAL: Testing
+# ============================================================
+pytest>=7.4.0
+
+# ============================================================
+# OPTIONAL: Report enrichment / data analysis
+# ============================================================
+# pandas>=2.0.0
+# matplotlib>=3.7.0
+
+# ============================================================
+# OPTIONAL: API-served agents
+# ============================================================
+# requests>=2.31.0       # For wrapping HTTP-based agents
+# fastapi>=0.104.0       # If you want to expose the framework as an API
+# uvicorn>=0.24.0
