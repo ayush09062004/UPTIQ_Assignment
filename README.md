@@ -25,7 +25,7 @@ A **research-grade, agent-agnostic evaluation framework** for testing any AI age
 ### 1. Clone & Install
 
 ```bash
-https://github.com/ayush09062004/UPTIQ_Assignment.git
+gh repo clone ayush09062004/UPTIQ_Assignment
 
 # Minimal install (no ML dependencies — uses heuristic judge)
 pip install pytest
