@@ -1,10 +1,10 @@
-# 🧪 Agent Evaluation Framework
+# Agent Evaluation Framework
 
 A **research-grade, agent-agnostic evaluation framework** for testing any AI agent using predefined test cases, automated LLM-as-a-judge scoring, rule-based safety checks, and adversarial red-teaming — all with **zero API costs** (fully open-source).
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 | Feature | Details |
 |---|---|
@@ -25,8 +25,7 @@ A **research-grade, agent-agnostic evaluation framework** for testing any AI age
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/your-username/agent-eval-framework
-cd agent-eval-framework
+https://github.com/ayush09062004/UPTIQ_Assignment.git
 
 # Minimal install (no ML dependencies — uses heuristic judge)
 pip install pytest
